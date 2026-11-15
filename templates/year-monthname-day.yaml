@@ -1,0 +1,8 @@
+name: year-monthname-day
+title: Year, month name, day
+description: Two-digit year, short month name, then day folders (26/Jan/01). The day layout with readable months.
+pattern: "{yy}/{mon}/{dd}"
+seed: month
+triggers: [year month name day, 26/Jan/01]
+notes: Month folders sort alphabetically, not by date, in most file managers.
+example: ["26/Jan/01", "26/Jan/02", "..."]

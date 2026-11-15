@@ -1,0 +1,7 @@
+name: year-month
+title: Year, then month
+description: Two-digit year folders with numbered months inside (25/01, 25/02). The general-purpose archive layout.
+pattern: "{yy}/{mm}"
+seed: year
+triggers: [year then month, year month, 25/01]
+example: ["23/", "24/", "25/01", "25/02", "..."]

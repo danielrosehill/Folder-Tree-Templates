@@ -1,0 +1,8 @@
+name: flat-ddmmyy
+title: Flat dates
+description: One flat folder per day named DDMMYY (010126 is 1 January 2026), with no nesting. For short-lived dated batches.
+pattern: "{dd}{mm}{yy}"
+seed: month
+triggers: [flat dates, one folder per day, ddmmyy, 010126]
+notes: Day-first order does not sort chronologically; use it where the folder list stays short.
+example: ["010126", "020126", "..."]

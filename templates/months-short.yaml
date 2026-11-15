@@ -1,0 +1,7 @@
+name: months-short
+title: Months, shorthand
+description: Month folders by short English name only (Jan to Dec). Reads well but sorts alphabetically, not by date. No year level.
+pattern: "{mon}"
+seed: year
+triggers: [month names, shorthand months, Jan Feb Mar]
+example: ["Jan", "Feb", "Mar", "...", "Dec"]

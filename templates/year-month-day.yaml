@@ -1,0 +1,7 @@
+name: year-month-day
+title: Year, month, day
+description: Two-digit year, numbered month, then day folders (26/01/01). For daily output such as recordings, scans or photo days.
+pattern: "{yy}/{mm}/{dd}"
+seed: month
+triggers: [year month day, daily folders, 26/01/01]
+example: ["26/01/01", "26/01/02", "..."]

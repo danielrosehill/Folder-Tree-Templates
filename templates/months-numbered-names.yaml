@@ -1,0 +1,7 @@
+name: months-numbered-names
+title: Months, disambiguated
+description: Month folders carrying both number and short name (01-Jan to 12-Dec), so they sort in order and read unambiguously. No year level.
+pattern: "{mm}-{mon}"
+seed: year
+triggers: [months disambig, number and month name, 01-Jan]
+example: ["01-Jan", "02-Feb", "...", "12-Dec"]

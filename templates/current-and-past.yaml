@@ -1,0 +1,11 @@
+name: current-and-past
+title: Current and past years
+description: This year's months live under current/ (current/01), earlier years under their two-digit year (25/01). Rollover renames current/ at the new year.
+pattern: "{slot}/{mm}"
+seed: year
+triggers: [current and past year, current folder, current/01]
+notes: |
+  {slot} renders as "current" for the year recorded in .folder-tree.json and as the
+  two-digit year otherwise. In January, run `ftt.py rollover <target> --apply` to move
+  current/ into last year's folder, then seed a fresh current/.
+example: ["current/01", "current/02", "25/01", "24/12"]

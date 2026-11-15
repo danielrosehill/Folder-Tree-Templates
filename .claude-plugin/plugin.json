@@ -1,0 +1,11 @@
+{
+  "name": "folder-tree-templates",
+  "displayName": "Folder Tree Templates",
+  "version": "1.0.0",
+  "description": "Dated folder-tree templates (months, year/month, year/month/day, flat DDMMYY, current-and-past): seed them, restructure existing trees into them, sort files by metadata date. Your own templates live in a private overlay.",
+  "author": {"name": "Daniel Rosehill", "email": "public@danielrosehill.com", "url": "https://danielrosehill.com"},
+  "homepage": "https://github.com/danielrosehill/Folder-Tree-Templates",
+  "repository": "https://github.com/danielrosehill/Folder-Tree-Templates",
+  "license": "MIT",
+  "keywords": ["filesystem", "folders", "organisation", "dates", "exif", "templates"]
+}

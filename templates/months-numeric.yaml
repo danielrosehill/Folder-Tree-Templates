@@ -1,0 +1,7 @@
+name: months-numeric
+title: Simple months
+description: Twelve numbered month folders, 01 to 12, with no year level. For use inside a folder that is already one year.
+pattern: "{mm}"
+seed: year
+triggers: [simple months, numbered months, month folders]
+example: ["01", "02", "03", "...", "12"]

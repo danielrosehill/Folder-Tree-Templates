@@ -17,6 +17,10 @@ Run `${CLAUDE_PLUGIN_ROOT}/scripts/ftt.py where` (needs `uv`). It reports the ov
 4. **Show** `date_sources` (how many dated from metadata vs mtime), `years`, the sample and any `warning`. A high mtime share on photos usually means copied files with reset times: say so. Confirm before applying.
 5. **Apply:** add `--apply`. Report `moved` and `undo_log`. Undo with `ftt.py undo <log>`.
 
+## Combining with other facets
+
+Date inside another split ("by type, then by month"), or on cloud storage via rclone: use `compose-structure` with `date:<template>` as a facet, e.g. `type/date:year-month`.
+
 ## Data storage
 
 - Templates: built-ins in `${CLAUDE_PLUGIN_ROOT}/templates/`, the user's own in `<overlay>/templates/`. A user template with the same name wins.

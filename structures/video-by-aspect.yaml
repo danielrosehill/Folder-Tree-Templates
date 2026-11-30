@@ -1,0 +1,4 @@
+name: video-by-aspect
+description: "Video by aspect ratio: 16x9, 9x16, 4x3, 1x1, 21x9 and others."
+by: "aspect"
+only: [Video]

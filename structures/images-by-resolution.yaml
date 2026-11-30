@@ -1,0 +1,4 @@
+name: images-by-resolution
+description: "Images by megapixel band: 40MP-plus, 20-40MP, 8-20MP, 2-8MP, under-2MP."
+by: "resolution"
+only: [Images]

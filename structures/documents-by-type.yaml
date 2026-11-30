@@ -1,0 +1,4 @@
+name: documents-by-type
+description: "Documents split into PDF, Word-Processing, Spreadsheets, Presentations, Text, Ebooks."
+by: "doctype"
+only: [Documents]

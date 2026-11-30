@@ -1,0 +1,4 @@
+name: video-by-resolution-then-aspect
+description: "Video by resolution class, then aspect ratio inside (4K/16x9, 1080p/9x16)."
+by: "resolution/aspect"
+only: [Video]

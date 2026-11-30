@@ -1,0 +1,4 @@
+name: video-by-resolution
+description: "Video by resolution class: 8K, 4K, 1440p, 1080p, 720p, 480p, below-480p."
+by: "resolution"
+only: [Video]

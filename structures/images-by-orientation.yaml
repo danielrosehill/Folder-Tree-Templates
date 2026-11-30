@@ -1,0 +1,4 @@
+name: images-by-orientation
+description: "Images by landscape, portrait or square."
+by: "orientation"
+only: [Images]

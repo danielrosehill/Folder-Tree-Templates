@@ -1,0 +1,3 @@
+name: type-then-year-month
+description: "Kind of file, then year and month inside each kind (Images/25/01)."
+by: "type/date:year-month"

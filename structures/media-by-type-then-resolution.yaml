@@ -1,0 +1,4 @@
+name: media-by-type-then-resolution
+description: "Images and video by kind, then resolution (Video/4K, Images/8-20MP)."
+by: "type/resolution"
+only: [Images,Video]
